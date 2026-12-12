@@ -172,11 +172,3 @@ Recommendations and full discussion: [docs/executive_summary.pdf](docs/executive
 4. Target Attainment % is blank when a channel, product or customer filter is applied, because targets exist only per store-month.
 5. 66 returns are dated January 2026. On the order-date timeline they belong to 2025 sales; they appear in 2026 only on the return-date visual.
 6. Dashboard patterns show association, not causation.
-
-## 12. Authorship and AI-assistance disclosure
-I built the Power BI report and made the screenshots and Git commits myself. **AI assistance (Claude, by Anthropic)** was used to:
-- profile the raw CSVs and pre-compute reference totals for validation
-- draft the Power Query M and DAX code
-- draft the documentation and executive summary text.
-
-I ran, tested and adapted all code in Power BI Desktop, confirmed that every reported figure matches my PBIX, and can explain every Power Query step, relationship, measure and conclusion.
